@@ -1,5 +1,5 @@
 
-**Creating the Previous and Next Buttons **
+**Creating the Previous and Next Buttons (TEST) **
 
 Our test for implementing the Previous and Next buttons :
 
@@ -13,18 +13,5 @@ inside the TikTokViewer.spec.js
     expect(wrapper.find('button.next').length).toEqual(1);
   })
 
-We then implemented them in the TikTokViewer.jsx file like so : 
-
-  render = () => {
-    return (
-      <div className="tik-tok-viewer" data-cy="tik-tok">
-        {this.state.title}
-        {this.state.html}
-        <button className="previous">Previous</button>
-        <button className="next">Next</button>
-      </div>
-    );
-  };
-}
 
 
