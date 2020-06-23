@@ -1,6 +1,3 @@
-
-**Creating the Previous and Next Buttons (TEST) **
-
 Our test for implementing the Previous and Next buttons :
 
 inside the TikTokViewer.spec.js
